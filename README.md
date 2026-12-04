@@ -3,13 +3,13 @@
 
 This is the project README file. It contains important information about the project setup, configuration, and usage.
 
+## Project Description
+
+This is a full-stack application built with React on the frontend and FastAPI on the backend. The project follows modern web development best practices and includes a comprehensive design system for consistent UI/UX implementation.
+
 ## Installation
 
 To install the project dependencies, run:
 
 ```bash
 npm install
-
-
-<!-- fidelity-fix-verify-4 -->
-
