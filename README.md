@@ -9,7 +9,3 @@ To install the project dependencies, run:
 
 ```bash
 npm install
-
-
-<!-- fidelity-fix-verify-4 -->
-
